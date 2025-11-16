@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBot</title>
+</head>
+<body>
+<h1>ChatBot - Recommandation de produit</h1>
+<form id="chatForm">
+    <label for="budget">Quel est votre budget ? (e.g., 100, 500, 1000):</label>
+    <input type="number" id="budget" name="budget" required><br>
+
+    <label for="type">Quel type de produit recherchez-vous ? (e.g., smartphone, ordinateur, casque):</label>
+    <input type="text" id="type" name="type" required><br>
+
+    <label for="criteria">Quel est le critère le plus important pour vous ? (e.g., performance, design, prix):</label>
+    <input type="text" id="criteria" name="criteria" required><br>
+
+    <button type="submit">Obtenir la recommandation</button>
+</form>
+
+<h2>Recommandation :</h2>
+<pre id="recommendation"></pre>
+
+<script>
+    document.getElementById('chatForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const budget = document.getElementById('budget').value;
+        const type = document.getElementById('type').value;
+        const criteria = document.getElementById('criteria').value ;
+
+    //     fetch(/chatbot/recommendation?budget=${budget}&type=${type}&criteria=${criteria})
+    // .then(response => response.text())
+    //         .then(data => {
+    //             document.getElementById('recommendation').innerText = data;
+    //         });
+    });
+</script>
+</body>
+</html>
